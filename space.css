@@ -1,0 +1,219 @@
+/* global */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: url(./images/stars.jpg);
+  background-size: contain;
+  color: #fff;
+  margin: 0;
+  background-attachment: fixed;
+  font-family: "Montserrat Alternates", sans-serif;
+}
+
+h1 {
+  font-family: "Rubik Moonrocks", cursive;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* text */
+h2 {
+  margin-top: 0;
+}
+
+p {
+  font-size: 16px;
+  line-height: 24px;
+}
+
+/* media */
+img {
+  width: 100%;
+}
+
+/* tables */
+table {
+  border: 2px solid rgba(255 255 255 / 0.4);
+  border-collapse: collapse;
+  width: 100%;
+}
+th {
+  padding: 20px;
+  background: rgba(255 255 255 / 0.2);
+  text-align: left;
+}
+td {
+  padding: 20px;
+}
+td:nth-child(odd) {
+  background: rgba(255 255 255 / 0.1);
+}
+
+/* forms */
+.input {
+  margin-bottom: 30px;
+}
+
+input[type="text"],
+textarea {
+  padding: 10px;
+  width: 100%;
+  font-size: 16px;
+  font-family: "Montserrat Alternates", sans-serif;
+}
+
+label {
+  display: block;
+  margin-bottom: 10px;
+}
+
+button {
+  background: #fff;
+  padding: 10px 20px;
+  font-size: 16px;
+  font-family: "Montserrat Alternates", sans-serif;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #ff0;
+}
+
+/* header */
+header {
+  background: url(./images/earth.jpg);
+  background-size: cover;
+  background-position: center top;
+}
+
+header h1 {
+  font-family: "Rubik Moonrocks", cursive;
+  font-size: 40px;
+  text-align: center;
+  padding: 50px 25px;
+  margin: 0;
+}
+
+/* nav */
+nav ul {
+  /* can use classes to reduce these later*/
+  background: #f00;
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li a {
+  display: block;
+  color: #fff;
+  font-size: 16px;
+  text-decoration: none;
+  padding: 10px 25px;
+  transition: all 0.5s;
+}
+
+nav ul li a:hover {
+  color: #ff0;
+}
+
+nav {
+  position: sticky;
+  top: 0;
+}
+
+/* main */
+
+/* rows */
+.row {
+  margin: 50px 0;
+}
+
+/* columns */
+.column-with-text {
+  padding: 50px;
+}
+
+.column-with-media {
+  padding: 0 50px;
+}
+
+.column-with-table {
+  overflow: auto;
+}
+
+.column-background-white {
+  background: #fff;
+  color: #000;
+}
+
+.column-background-transparent {
+  background: rgba(255 255 255 / 0.2);
+}
+
+.column-size-double {
+  flex: 2;
+}
+
+/* footer */
+footer {
+  padding: 10px 25px;
+}
+
+footer ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+}
+
+footer ul li a {
+  display: block;
+  color: #fff;
+  text-decoration: none;
+  padding-left: 25px;
+  transition: all 0.5s;
+}
+
+footer ul li a:hover {
+  color: #ff0;
+}
+
+/* media queries */
+@media (min-width: 900px) {
+  header h1 {
+    font-size: 80px;
+    padding: 150px 25px;
+  }
+
+  footer {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  main {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .row {
+    display: flex;
+  }
+
+  .row-reversed {
+    flex-direction: row-reverse;
+  }
+
+  .column {
+    margin: 0 25px;
+    flex: 1;
+  }
+}
